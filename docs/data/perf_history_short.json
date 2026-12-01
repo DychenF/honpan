@@ -30,7 +30,7 @@
   {
     "date": "2026-10-14",
     "portfolioPct": -0.01,
-    "benchmarkPct": -2.10,
+    "benchmarkPct": -2.1,
     "portfolioBaseline": 1.27,
     "benchmarkClose": 4217.928
   },
@@ -65,7 +65,7 @@
   {
     "date": "2026-10-21",
     "portfolioPct": -0.01,
-    "benchmarkPct": -4.80,
+    "benchmarkPct": -4.8,
     "portfolioBaseline": 1.27,
     "benchmarkClose": 4101.952
   },
@@ -102,14 +102,14 @@
     "portfolioPct": -0.01,
     "benchmarkPct": -5.32,
     "portfolioBaseline": 1.27,
-    "benchmarkClose": 4079.500
+    "benchmarkClose": 4079.5
   },
   {
     "date": "2026-10-29",
     "portfolioPct": -0.01,
     "benchmarkPct": -6.31,
     "portfolioBaseline": 1.27,
-    "benchmarkClose": 4036.770
+    "benchmarkClose": 4036.77
   },
   {
     "date": "2026-10-30",
@@ -198,7 +198,7 @@
   {
     "date": "2026-11-17",
     "portfolioPct": 1.67,
-    "benchmarkPct": -7.90,
+    "benchmarkPct": -7.9,
     "portfolioBaseline": 1.27,
     "benchmarkClose": 3968.298
   },
@@ -212,7 +212,7 @@
   {
     "date": "2026-11-19",
     "portfolioPct": 1.67,
-    "benchmarkPct": -7.70,
+    "benchmarkPct": -7.7,
     "portfolioBaseline": 1.27,
     "benchmarkClose": 3976.689
   },
@@ -221,7 +221,7 @@
     "portfolioPct": 1.67,
     "benchmarkPct": -8.47,
     "portfolioBaseline": 1.27,
-    "benchmarkClose": 3943.780
+    "benchmarkClose": 3943.78
   },
   {
     "date": "2026-11-23",
@@ -254,7 +254,7 @@
   {
     "date": "2026-11-27",
     "portfolioPct": 2.75,
-    "benchmarkPct": -5.70,
+    "benchmarkPct": -5.7,
     "portfolioBaseline": 1.27,
     "benchmarkClose": 4062.859
   },
@@ -264,5 +264,12 @@
     "benchmarkPct": -4.51,
     "portfolioBaseline": 1.27,
     "benchmarkClose": 4114.071
+  },
+  {
+    "date": "2026-12-01",
+    "portfolioPct": 2.75,
+    "benchmarkPct": -5.33,
+    "portfolioBaseline": 1.27,
+    "benchmarkClose": 4079.123
   }
 ]
