@@ -278,5 +278,12 @@
     "benchmarkPct": -4.89,
     "portfolioBaseline": -1.8531,
     "benchmarkClose": 4082.213
+  },
+  {
+    "date": "2026-12-03",
+    "portfolioPct": 1.75,
+    "benchmarkPct": -5.62,
+    "portfolioBaseline": -1.8531,
+    "benchmarkClose": 4050.658
   }
 ]
